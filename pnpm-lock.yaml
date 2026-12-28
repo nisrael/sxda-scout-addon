@@ -326,8 +326,8 @@ importers:
         specifier: ^3.0.5
         version: 3.0.5(supports-color@8.1.1)
       '@types/jasmine':
-        specifier: 5.1.12
-        version: 5.1.12
+        specifier: 5.1.15
+        version: 5.1.15
       '@types/jasmine-jquery':
         specifier: 1.5.37
         version: 1.5.37
@@ -2191,9 +2191,6 @@ packages:
 
   '@types/jasmine-jquery@1.5.37':
     resolution: {integrity: sha512-8SMS6sDRxtIAyVdrgfJTm5DqURR0eQf3jHi4whIuhTAlllVeFixrCYlkW4LxNhC/CY5QfQb94qHVBXBE1VGocA==}
-
-  '@types/jasmine@5.1.12':
-    resolution: {integrity: sha512-1BzPxNsFDLDfj9InVR3IeY0ZVf4o9XV+4mDqoCfyPkbsA7dYyKAPAb2co6wLFlHcvxPlt1wShm7zQdV7uTfLGA==}
 
   '@types/jasmine@5.1.15':
     resolution: {integrity: sha512-ZAC8KjmV2MJxbNTrwXFN+HKeajpXQZp6KpPiR6Aa4XvaEnjP6qh23lL/Rqb7AYzlp3h/rcwDrQ7Gg7q28cQTQg==}
@@ -9250,8 +9247,6 @@ snapshots:
     dependencies:
       '@types/jasmine': 5.1.15
       '@types/jquery': 3.5.34
-
-  '@types/jasmine@5.1.12': {}
 
   '@types/jasmine@5.1.15': {}
 
